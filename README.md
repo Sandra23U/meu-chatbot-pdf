@@ -57,7 +57,7 @@ Os trechos recuperados são enviados junto com a pergunta para o modelo GPT-4o-m
 
 ## 1. Clone o repositório
 
-git clone https://github.com/SEU-USUARIO/meu-chatbot-pdf.git
+git clone https://github.com/Sandra23U/meu-chatbot-pdf.git
 
 cd meu-chatbot-pdf
 
